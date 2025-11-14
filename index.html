@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mamalaivasa — Grocery (Figma Replica)</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="delivery">Delivery in 10 minutes</div>
+      <div class="top-actions">Deliver to: <strong>401017</strong> &nbsp; | &nbsp; Track your order</div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">M</div>
+        <div class="brand-text">
+          <div class="brand-name">Mamalaivasa</div>
+          <div class="brand-sub">Grocery Store</div>
+        </div>
+      </div>
+
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+
+      <div class="header-actions">
+        <div class="search">
+          <input type="search" placeholder="Search essentials, groceries and more..." aria-label="Search"/>
+        </div>
+        <button class="icon login">Login</button>
+        <button class="icon cart">Cart (0)</button>
+      </div>
+    </div>
+  </header>
+  <nav class="main-nav" id="mainNav">
+    <ul>
+      <li><a href="#">Fruits & Vegetables <span class="arrow">▼</span></a></li>
+      <li><a href="#">Dairy & Breakfasts <span class="arrow">▼</span></a></li>
+      <li><a href="#">Egg, Meat & Fish <span class="arrow">▼</span></a></li>
+      <li><a href="#">Bath & Body <span class="arrow">▼</span></a></li>
+      <li><a href="#">Cold drinks & Juices <span class="arrow">▼</span></a></li>
+      <li><a href="#">Snacks & Munchies <span class="arrow">▼</span></a></li>
+      <li><a href="#">Icy Delights <span class="arrow">▼</span></a></li>
+    </ul>
+  </nav>
+  
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-slider" id="heroSlider">
+      
+            <!-- Slide 1 -->
+            <div class="slide" style="background-image: linear-gradient(90deg,#ffb347,#ff5e62);">
+              <div class="slide-content">
+                <h1>BEAT THE HEAT</h1>
+                <p>Best Deal on icy delights — Up to 50% OFF</p>
+                <a class="btn primary" href="#">Shop Now</a>
+              </div>
+              <div class="slide-image">
+                <img src="Images/three-ice-cream-cones-sit-table-with-one-that-says-ice-cream.jpg" style="width:320px;height:200px;">
+              </div>
+            </div>
+      
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: linear-gradient(90deg,#cb750b,#f40d47);">
+              <div class="slide-content">
+                <h1>SUMMER SAVINGS</h1>
+                <p>Almond Carnival & more — Hurry up!</p>
+                <a class="btn primary" href="#">View Offers</a>
+              </div>
+              <div class="slide-image">
+                <img src="Images/three-ice-cream-cones-sit-table-with-one-that-says-ice-cream.jpg" style="width:320px;height:200px;">
+              </div>
+            </div>
+      
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: linear-gradient(90deg,#b33333,#f40d47);">
+              <div class="slide-content">
+                <h1>SUMMER SAVINGS</h1>
+                <p>Almond Carnival & more — Hurry up!</p>
+                <a class="btn primary" href="#">View Offers</a>
+              </div>
+              <div class="slide-image">
+                <img src="Images/three-ice-cream-cones-sit-table-with-one-that-says-ice-cream.jpg" style="width:320px;height:200px;">
+              </div>
+            </div>
+      
+          </div>
+      
+          <div class="hero-controls">
+            <button id="heroPrev" aria-label="Prev">‹</button>
+            <button id="heroNext" aria-label="Next">›</button>
+          </div>
+        </div>
+      </section>
+      
+
+    <!-- Categories -->
+    
+    <section class="categories">
+      <div class="container">
+        <h2>Shop From <span class="accent">Top Categories</span></h2>
+        <div class="cat-row">
+          <!-- repeat category -->
+          <div class="cat">
+            <img src="Images/close-up-healthy-fresh-organic-vegetables-tray-white-background.jpg" alt="Fruits & Vegetables">
+            <div class="cat-title">Fruits & Vegetables</div>
+          </div>
+          <div class="cat">
+            <img src="Images/milk-cereal.jpg" alt="Dairy">
+            <div class="cat-title">Dairy & Breakfast</div>
+          </div>
+          <div class="cat">
+            <img src="Images/delicious-ingredients-keto-diet.jpg" alt="Egg">
+            <div class="cat-title">Egg, Meat & Fish</div>
+          </div>
+          <div class="cat">
+            <img src="Images/rock-salt-soap-dispenser-against-white-background.jpg" alt="Bath">
+            <div class="cat-title">Bath & Body</div>
+          </div>
+          <div class="cat">
+            <img src="Images/OIUG0X0.jpg" alt="Drinks">
+            <div class="cat-title">Cold Drinks & Juices</div>
+          </div>
+          <div class="cat">
+            <img src="Images/lays_packets.jpg" alt="Snacks">
+            <div class="cat-title">Snacks & Munchies</div>
+          </div>
+          <div class="cat">
+            <img src="Images/download.jpg" alt="Drinks">
+            <div class="cat-title">Snacks</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supersaver (product strip) -->
+    <section class="product-section">
+      <div class="container section-head">
+        <h3>Supersaver <span class="muted">Up to 50% off</span></h3>
+        <a class="view-all" href="#">View All ›</a>
+      </div>
+
+      <div class="container product-strip" id="supersaver">
+        <!-- product card -->
+        <article class="product-card">
+          <div class="badge">50% OFF</div>
+          <img src="Images/bottles-with-fresh-homemade-lemonade.jpg" alt="product">
+          <h4>Natural Mixed Fruit Juice</h4>
+          <div class="price-row">
+            <div class="price">₹130 <span class="old">₹260</span></div>
+            <button class="add">ADD</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="badge">40% OFF</div>
+          <img src="Images/white-eggs-composition.jpg" alt="product">
+          <h4>Hen Fruit White Protein Rich Eggs</h4>
+          <div class="price-row">
+            <div class="price">₹180 <span class="old">₹300</span></div>
+            <button class="add">ADD</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="badge">24% OFF</div>
+          <img src="Images/cheese packets.jpg" alt="product">
+          <h4>Go Cheese Slices</h4>
+          <div class="price-row">
+            <div class="price">₹125 <span class="old">₹165</span></div>
+            <button class="add">ADD</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="badge">46% OFF</div>
+          <img src="Images/rock-salt-soap-dispenser-against-white-background.jpg" alt="product">
+          <h4>Soan Papdi by Charlie's</h4>
+          <div class="price-row">
+            <div class="price">₹90 <span class="old">₹170</span></div>
+            <button class="add">ADD</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="badge">30% OFF</div>
+          <img src="Images/cho syrap.jpg" alt="product">
+          <h4>Chocolate Thickener Syrup</h4>
+          <div class="price-row">
+            <div class="price">₹140 <span class="old">₹200</span></div>
+            <button class="add">ADD</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Vegetables & Fruits (grid) -->
+    <section class="product-section">
+        <div class="container section-head">
+          <h3> Vegetables & Fruits <span class="muted">Up to 20% off</span></h3>
+          <a class="view-all" href="#">View All ›</a>
+        </div>
+  
+        <div class="container product-strip" id="supersaver">
+          <!-- product card -->
+          <article class="product-card">
+            <div class="badge">20% OFF</div>
+            <img src="Images/tomo_1.jpg" alt="product">
+            <h4>Hybird Tomato 500 g</h4>
+            <div class="price-row">
+              <div class="price">₹30 <span class="old">₹60</span></div>
+              <button class="add">ADD</button>
+            </div>
+          </article>
+  
+          <article class="product-card">
+            <div class="badge">18% OFF</div>
+            <img src="Images/oin.avif" alt="product">
+            <h4>Onion 1 KG</h4>
+            <div class="price-row">
+              <div class="price">₹80 <span class="old">₹100</span></div>
+              <button class="add">ADD</button>
+            </div>
+          </article>
+  
+          <article class="product-card">
+            <div class="badge">10% OFF</div>
+            <img src="Images/poto_1.jpg" alt="product">
+            <h4>Potato 1 KG</h4>
+            <div class="price-row">
+              <div class="price">₹65 <span class="old">₹95</span></div>
+              <button class="add">ADD</button>
+            </div>
+          </article>
+  
+          <article class="product-card">
+            <div class="badge">19% OFF</div>
+            <img src="Images/chill_1.jpg" alt="product">
+            <h4>Green Chilli 100 g</h4>
+            <div class="price-row">
+              <div class="price">₹17 <span class="old">₹20</span></div>
+              <button class="add">ADD</button>
+            </div>
+          </article>
+  
+          <article class="product-card">
+            <div class="badge">14% OFF</div>
+            <img src="Images/lady_1.jpg" alt="product">
+            <h4>Lady Finger 250 g</h4>
+            <div class="price-row">
+              <div class="price">₹25 <span class="old">₹30</span></div>
+              <button class="add">ADD</button>
+            </div>
+          </article>
+        </div>
+      </section>
+  
+
+    <!-- Featured Brands banner -->
+    <section class="brands">
+        <div class="container">
+          <div class="brand-top">
+            <h3>Featured Brands</h3>
+            <a href="#" class="view-all">View All ›</a>
+          </div>
+      
+          <div class="brand-strip">
+      
+            <!-- Brand Card 1 -->
+            <div class="brand-card" style="background:#0f9d58">
+              <div class="brand-left">
+                <img src="Images/logo-removebg-preview.png" class="brand-logo">
+                <div class="brand-tag">Cook Exotic Dishes</div>
+                <div class="brand-offer">UP to <span>20% OFF</span></div>
+              </div>
+      
+              <img src="Images/daaw-removebg-preview.png" class="brand-product">
+            </div>
+      
+            <!-- Brand Card 2 -->
+            <div class="brand-card" style="background:#1e3d8e">
+              <div class="brand-left">
+                <img src="Images/ash-removebg-preview.png" class="brand-logo">
+                <div class="brand-tag">World’s No.1 Rice</div>
+                <div class="brand-offer">UP to <span>40% OFF</span></div>
+              </div>
+              <img src="Images/ashi_1-removebg-preview.png" class="brand-product">
+            </div>
+      
+            <!-- Brand Card 3 -->
+            <div class="brand-card" style="background:#63a72d">
+              <div class="brand-left">
+                <img src="Images/ley-removebg-preview.png" class="brand-logo">
+                <div class="brand-tag">Green Tastea!</div>
+                <div class="brand-offer">UP to <span>25% OFF</span></div>
+              </div>
+              <img src="Images/tetl_1-removebg-preview.png" class="brand-product">
+            </div>
+      
+          </div>
+        </div>
+      </section>
+      
+    <!-- Cold Drinks & Juices (grid) -->
+    <section class="product-section">
+        <div class="container section-head">
+          <h3> Cold Drinks & Juices <span class="muted">Up to 40% off</span></h3>
+          <a class="view-all" href="#">View All ›</a>
+        </div>
+  
+        <div class="container product-strip" id="supersaver">
+          <!-- product card -->
+          <article class="product-card">
+            <div class="badge">18% OFF</div>
+            <img src="Images/coc_1.jpg" alt="product">
+            <h4>Storia 100% Tender Coconut Water</h4>
+            <div class="price-row">
+              <div class="price">₹130 <span class="old">₹160</span></div>
+              <button class="add">ADD</button>
+            </div>
+          </article>
+  
+          <article class="product-card">
+            <div class="badge">38% OFF</div>
+            <img src="Images/bjuci_1.jpg" alt="product">
+            <h4>B Natural Mixed Fruit Juice(Buy 1 Get 1 FREE!!)</h4>
+            <div class="price-row">
+              <div class="price">₹90 <span class="old">₹110</span></div>
+              <button class="add">ADD</button>
+            </div>
+          </article>
+  
+          <article class="product-card">
+           
+            <img src="Images/energe_1.jpg" alt="product">
+            <h4>Sting Energy Drink Pock of 2</h4>
+            <div class="price-row">
+              <div class="price">₹35 <span class="old">₹55</span></div>
+              <button class="add">ADD</button>
+            </div>
+          </article>
+  
+          <article class="product-card">
+            <div class="badge">19% OFF</div>
+            <img src="Images/maaz_1.jpg" alt="product">
+            <h4>Maaza Mango Drink</h4>
+            <div class="price-row">
+              <div class="price">₹70 <span class="old">₹90</span></div>
+              <button class="add">ADD</button>
+            </div>
+          </article>
+  
+          <article class="product-card">
+           
+            <img src="Images/bi-2.jpg" alt="product">
+            <h4>Bisieri Packaged Water</h4>
+            <div class="price-row">
+              <div class="price">₹45 <span class="old">₹60</span></div>
+              <button class="add">ADD</button>
+            </div>
+          </article>
+        </div>
+      </section>
+  
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo small">M</div>
+          <div>Mamalaivasa Grocery Store</div>
+          <div class="contact">
+            <div>WhatsApp: +91 9945392322</div>
+            <div>Call us: +91 9945397474</div>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Popular Categories</h4>
+          <ul>
+            <li>Fruits & Vegetables</li>
+            <li>Dairy & Breakfast</li>
+            <li>Egg, Meat & Fish</li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Customer Services</h4>
+          <ul>
+            <li>About Us</li><li>Terms & Conditions</li><li>Privacy Policy</li>
+          </ul>
+        </div>
+
+        <div class="footer-apps">
+          <h4>Download App</h4>
+          <div class="app-buttons">
+            <img src="https://via.placeholder.com/140x42?text=App+Store" alt="appstore">
+            <img src="https://via.placeholder.com/140x42?text=Google+Play" alt="playstore">
+          </div>
+        </div>
+      </div>
+
+      <div class="container copyright">
+        © <span id="year"></span> Mamalaivasa — All rights reserved
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
